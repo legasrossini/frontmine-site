@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="#080e18" name="theme-color"/>
+<meta content="FrontMine: Cold War — sobrevivência, facções, profissões, tecnologia e guerra fria no Minecraft." name="description"/>
+<title>FrontMine: Cold War — Sobreviva. Evolua. Escolha seu lado.</title>
+<link href="assets/frontmine-logo.webp" rel="icon" type="image/webp"/>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--bg:#070c15;--surface:#101b2a;--line:rgba(202,219,240,.14);--txt:#f2f4f8;--muted:#9daab9;--gold:#eebd73;--blue:#4aa8ff;--red:#ff5365;--green:#a9e2b1;--radius:14px}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.7 Inter,Arial,sans-serif;overflow-x:hidden}body:before{content:"";position:fixed;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 3px,rgba(255,255,255,.015) 4px);pointer-events:none;z-index:30;opacity:.4}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}img{max-width:100%}.shell{width:min(1200px,calc(100% - 48px));margin:auto}.eyebrow{font:700 12px/1.5 Inter,sans-serif;letter-spacing:.23em;text-transform:uppercase;color:var(--gold)}h1,h2,h3,h4,p{margin-top:0}h1,h2,h3,.display{font-family:'Barlow Condensed',Impact,'Arial Narrow',sans-serif;text-transform:uppercase;line-height:1.04;letter-spacing:.012em}h2{font-size:clamp(39px,5vw,74px);margin:12px 0 18px}h3{font-size:30px;margin:0 0 12px}p{color:var(--muted)}.section{padding:104px 0;position:relative}.section-head{max-width:710px;margin-bottom:40px}.section-head p{font-size:16px}.topbar{position:fixed;inset:0 0 auto;height:76px;z-index:50;background:rgba(6,11,20,.82);border-bottom:1px solid var(--line);backdrop-filter:blur(22px)}.nav{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:12px;white-space:nowrap;font-family:'Barlow Condensed',sans-serif;font-size:24px;font-weight:800;letter-spacing:.07em}.brand-mark{width:41px;height:41px;object-fit:contain}.brand small{color:var(--gold);font-size:13px;margin-left:4px}.links{display:flex;gap:26px;align-items:center}.links a{color:#ccd4df;font-size:13px;font-weight:650;transition:color .2s}.links a:hover{color:var(--gold)}.nav-actions{display:flex;align-items:center;gap:9px}.sound,.menu-btn{border:1px solid var(--line);background:rgba(255,255,255,.055);border-radius:9px;padding:9px 12px;color:#f5f5f8;display:flex;gap:8px;align-items:center;font-size:13px}.sound.active{color:var(--gold);border-color:rgba(238,189,115,.45)}.menu-btn{display:none}.hero{min-height:100svh;padding-top:76px;display:flex;align-items:center;position:relative;overflow:hidden;text-align:center}.hero-bg{position:absolute;inset:0;background-image:linear-gradient(180deg,rgba(5,9,18,.18) 0%,rgba(5,9,18,.28) 40%,rgba(7,12,21,.83) 82%,#070c15 100%),url('assets/cold-war-world.webp');background-position:center,center;background-size:cover;transform:scale(1.06);animation:herozoom 25s ease-in-out infinite alternate}.hero:before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(ellipse at center,transparent 10%,rgba(5,9,18,.37) 85%)}.hero-content{position:relative;z-index:2;padding-top:55px;padding-bottom:90px}.hero-logo{display:block;width:min(790px,89vw);margin:0 auto -10px;filter:drop-shadow(0 24px 35px #0009);animation:rise .9s both}.hero-kicker{margin:0 0 16px;font-size:12px;letter-spacing:.32em;color:#f9dcb8;text-transform:uppercase;font-weight:800}.hero h1{font-size:clamp(36px,5vw,70px);text-shadow:0 5px 35px #000b;margin:0 0 18px}.hero-copy{max-width:620px;margin:0 auto 26px;color:#edf1f5;font-size:16px;text-shadow:0 3px 16px black}.cta-row{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 25px;font-size:13px;font-weight:800;letter-spacing:.055em;text-transform:uppercase;transition:transform .2s,background .2s,border-color .2s}.btn:hover{transform:translateY(-3px)}.btn-gold{background:linear-gradient(125deg,#efd09a,#d89f57);border-color:transparent;color:#1b1720;box-shadow:0 10px 40px #e9ad5828}.btn-ghost{background:#101b2acc;color:white}.scroll-cue{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:2;color:#a9bbcd;letter-spacing:.3em;text-transform:uppercase;font-size:10px}.scroll-cue:after{content:"";display:block;margin:12px auto 0;width:1px;height:32px;background:linear-gradient(var(--gold),transparent)}.stats{position:relative;z-index:3;margin-top:-43px;display:grid;grid-template-columns:repeat(4,1fr);background:#101927;border:1px solid var(--line);border-radius:13px;overflow:hidden;box-shadow:0 24px 80px #0005}.stat{padding:23px 15px;text-align:center;border-right:1px solid var(--line)}.stat:last-child{border:0}.stat strong{font:800 36px 'Barlow Condensed',sans-serif;color:var(--gold)}.stat span{display:block;font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:linear-gradient(150deg,rgba(29,42,61,.85),rgba(12,20,33,.96));border:1px solid var(--line);border-radius:var(--radius);padding:29px;transition:transform .25s,border-color .25s}.card:hover{transform:translateY(-4px);border-color:#eebd7360}.card p:last-child{margin-bottom:0}.faction{position:relative;min-height:390px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:35px}.faction:before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(3,10,22,.2),rgba(6,10,20,.8) 52%,#0b1320 95%);}.faction.blue{background:radial-gradient(at 75% 0%,#24538a,#0b1320 70%)}.faction.red{background:radial-gradient(at 15% 0%,#853c4a,#0b1320 70%)}.faction>*{position:relative;z-index:1}.faction .icon-big{font-size:68px;line-height:1;margin-bottom:42px;filter:drop-shadow(0 12px 20px #0008)}.faction h3{font-size:43px}.faction.blue h3{color:#70b7ff}.faction.red h3{color:#ff8290}.faction ul{padding:0;list-style:none;margin:15px 0 0}.faction li{color:#cdd7e4;padding:5px 0;font-size:13px}.faction li:before{content:"◆";font-size:10px;margin-right:10px;color:var(--gold)}.faction p{color:#d8deeb}.quote{border-left:2px solid var(--gold);padding-left:20px;color:#d8e1ee;font-style:italic;margin:23px 0}.profession .role-icon{font-size:42px;margin-bottom:16px}.profession h3{font-size:37px}.tag{display:inline-block;color:var(--gold);background:#eebd7319;border:1px solid #eebd733b;padding:4px 9px;border-radius:5px;text-transform:uppercase;letter-spacing:.12em;font-size:10px;font-weight:800;margin-bottom:16px}.chips{display:flex;gap:7px;flex-wrap:wrap;margin-top:20px}.chip{padding:6px 10px;border:1px solid #ffffff25;border-radius:5px;font-size:12px;color:#d8e6f7}.skills{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.skill{padding:24px 16px;text-align:center;background:#121f2f;border:1px solid var(--line);border-radius:12px}.skill .symbol{font-size:37px;display:block;margin-bottom:12px}.skill strong{display:block;font:700 23px 'Barlow Condensed';letter-spacing:.04em;text-transform:uppercase}.skill small{color:#97a8bb;font-size:12px}.progress-track{background:#26364a;height:4px;margin:18px 0 0;border-radius:4px;overflow:hidden}.progress-track:after{content:"";display:block;height:100%;width:32%;background:linear-gradient(90deg,#edc27f,#fff0c9)}.feature{position:relative;overflow:hidden}.feature:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,var(--gold),transparent)}.feature .num{font:800 56px 'Barlow Condensed';color:#ffffff13;position:absolute;right:25px;top:12px}.feature h3{margin-top:22px}.feature-icon{font-size:30px}.dark-section{background:linear-gradient(180deg,#0b1523,#101d2d 55%,#080d18)}.notes-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:0 0 20px;flex-wrap:wrap}.filters{display:flex;gap:7px;flex-wrap:wrap}.filter{background:#101d2d;color:#bac8d7;border:1px solid var(--line);padding:8px 13px;border-radius:6px;font-size:12px}.filter[aria-pressed="true"]{color:#0c1420;background:var(--gold);border-color:var(--gold);font-weight:800}.notes{display:grid;grid-template-columns:1fr 1fr;gap:15px}.note{background:#101b2b;border:1px solid var(--line);border-radius:12px;padding:22px 25px}.note-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}.version{font:800 29px 'Barlow Condensed';color:var(--gold)}.date{font-size:11px;color:#8596aa}.note h3{font-size:26px;margin:0 0 9px}.note p{font-size:13px;margin-bottom:0}.note ul{padding-left:18px;margin:10px 0 0;color:#b7c6d7;font-size:13px}.note li{margin-bottom:7px}.lore{background:linear-gradient(135deg,#19273a,#0a111d);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:grid;grid-template-columns:1.15fr 1fr}.lore-visual{min-height:360px;background:url('assets/cold-war-world.webp') center/cover;position:relative}.lore-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,#0c1521bb)}.lore-body{padding:45px;align-self:center}.lore-body h3{font-size:40px}.faq-list{border-top:1px solid var(--line)}details{border-bottom:1px solid var(--line);padding:17px 0}summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between}summary:after{content:'+';font-size:21px;color:var(--gold)}details[open] summary:after{content:'−'}details p{max-width:900px;margin:14px 0 0}.endcap{padding:72px 0;text-align:center;background:linear-gradient(0deg,#070c15,#162236)}.endcap img{width:min(430px,75vw)}.endcap h2{font-size:clamp(38px,5vw,67px);margin:5px 0 18px}.footer{border-top:1px solid var(--line);padding:22px 0;color:#92a0af;font-size:12px}.footer .shell{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.reveal{opacity:0;transform:translateY(27px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}.floating{position:fixed;right:19px;bottom:19px;z-index:40}.to-top{border:1px solid #eebd7366;background:#162236;color:var(--gold);padding:11px 14px;border-radius:9px;box-shadow:0 7px 18px #0007}.toast{position:fixed;left:50%;bottom:25px;z-index:100;transform:translate(-50%,20px);background:#203048;color:white;border:1px solid #eebd7377;border-radius:9px;padding:12px 18px;opacity:0;pointer-events:none;transition:.3s;font-size:13px}.toast.show{opacity:1;transform:translate(-50%,0)}@keyframes herozoom{from{transform:scale(1.04)}to{transform:scale(1.13)}}@keyframes rise{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}@media(max-width:1000px){.links{gap:13px}.links a{font-size:12px}.brand{font-size:19px}.skills{grid-template-columns:repeat(3,1fr)}}@media(max-width:760px){.shell{width:min(100% - 30px,1200px)}.topbar{height:65px}.hero{padding-top:65px}.links{position:absolute;top:65px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;background:#0b1422;padding:12px 22px 20px;border-bottom:1px solid var(--line)}.links.open{display:flex}.links a{padding:12px;border-bottom:1px solid #ffffff13}.menu-btn{display:flex}.brand small{display:none}.grid2,.grid3,.notes,.lore{grid-template-columns:1fr}.skills{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}.hero h1{font-size:39px}.hero-logo{width:100%;margin-bottom:3px}.section{padding:72px 0}.lore-visual{min-height:240px}.lore-visual:after{background:linear-gradient(0deg,#0c1521bb,transparent)}.lore-body{padding:27px}.faction{min-height:345px}.sound{font-size:0;gap:0}.sound span{font-size:19px}}@media(max-width:390px){.skills{grid-template-columns:1fr 1fr}.brand{font-size:17px}.brand-mark{width:34px;height:34px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Refinamento v2 — cabeçalho enxuto, composição da arte e clima sobreposto */
+.topbar{height:58px;background:rgba(5,10,20,.77)}
+.nav{justify-content:center;position:relative}
+.links{gap:clamp(20px,3vw,48px);justify-content:center}
+.links a{font-size:13px;letter-spacing:.035em}
+.hero{padding-top:58px}
+.hero-bg{background-position:center center,center top;transform:scale(1.025);animation:herozoomv2 25s ease-in-out infinite alternate}
+.hero-content{z-index:4;padding-top:20px;padding-bottom:110px}
+.hero-logo{width:min(755px,87vw)}
+.weather-overlay{position:absolute;inset:0;width:100%;height:100%;z-index:3;pointer-events:none}
+@keyframes herozoomv2{from{transform:scale(1.015)}to{transform:scale(1.075)}}
+@media(max-width:760px){.topbar{height:58px}.hero{padding-top:58px}.nav{justify-content:flex-end}.menu-btn{display:flex}.links{top:58px;gap:0;justify-content:flex-start}.hero-bg{background-position:center center,center top}.hero-content{padding-top:35px}.hero-logo{width:min(94vw,700px)}}
+@media(prefers-reduced-motion:reduce){.weather-overlay{display:none}}
+
+/* Profissões — edição cinematográfica, artes oficiais e motion responsivo */
+.professions-section{background:radial-gradient(ellipse at 12% 30%,rgba(58,109,156,.13),transparent 43%),radial-gradient(ellipse at 88% 58%,rgba(195,119,48,.12),transparent 42%),#090f1a;overflow:hidden}
+.profession-heading{max-width:850px}.accent-gold{color:var(--gold)}
+.career-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;perspective:1400px}
+.career-card{--edge:#69b3e4;--tint:83,153,213;position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(160deg,#172437,#0c1421 65%,#0b111b);border:1px solid rgba(var(--tint),.35);border-radius:19px;min-width:0;transform-style:preserve-3d;box-shadow:0 22px 75px #0005;transition:border-color .45s,box-shadow .45s,transform .35s;will-change:transform}
+.career-card.engineer{--edge:#f1b45b;--tint:226,162,72;background:linear-gradient(160deg,#2a241e,#141822 60%,#0c111b)}
+.career-card:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,transparent,var(--edge),transparent);z-index:5}
+.career-card:hover{border-color:rgba(var(--tint),.8);box-shadow:0 24px 85px rgba(var(--tint),.17),0 22px 80px #0008}
+.career-topline{position:absolute;z-index:4;top:0;left:0;right:0;padding:20px 25px;display:flex;justify-content:space-between;align-items:center;color:#c4d0df;font-size:10px;letter-spacing:.19em;font-weight:800}
+.career-index i{display:inline-block;width:17px;border-top:1px solid var(--edge);vertical-align:middle;margin:0 10px}
+.career-cross{font-size:24px;color:var(--edge);opacity:.7}
+.career-stage{height:390px;position:relative;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;background:radial-gradient(ellipse at 50% 64%,rgba(var(--tint),.22),transparent 58%),linear-gradient(180deg,rgba(4,12,24,.42),transparent 55%,rgba(10,17,28,.91))}
+.career-stage:after{content:"";z-index:2;position:absolute;inset:auto 0 0;height:120px;background:linear-gradient(transparent,#101a29);pointer-events:none}
+.engineer .career-stage:after{background:linear-gradient(transparent,#181b22)}
+.career-rings{position:absolute;width:380px;aspect-ratio:1;border:1px solid rgba(var(--tint),.19);border-radius:50%;top:49px;left:50%;transform:translateX(-50%);box-shadow:0 0 0 45px rgba(var(--tint),.035),0 0 0 90px rgba(var(--tint),.018);animation:ring-breathe 8s ease-in-out infinite alternate}
+.career-rings:before,.career-rings:after{content:"";position:absolute;inset:25px;border:1px dashed rgba(var(--tint),.24);border-radius:50%}
+.career-rings:after{inset:75px;border-style:solid;opacity:.65}
+.career-glow{position:absolute;inset:15% 4% 0;background:radial-gradient(ellipse at center,rgba(var(--tint),.25),transparent 70%);filter:blur(20px)}
+.career-figure{position:relative;z-index:1;height:390px;width:auto;max-width:none;object-fit:contain;object-position:bottom;filter:drop-shadow(0 28px 30px #0009);transform:translateY(28px) scale(1.09);transition:transform .8s cubic-bezier(.2,.75,.25,1),filter .8s}
+.career-card:hover .career-figure{transform:translateY(14px) scale(1.15);filter:drop-shadow(0 35px 32px #000b)}
+.career-copy{position:relative;z-index:4;padding:2px 30px 30px}
+.career-kicker{font-size:10px;font-weight:800;letter-spacing:.17em;color:var(--edge)}
+.career-copy h3{font-size:clamp(34px,3.8vw,53px);margin:9px 0 12px;line-height:1.02}
+.career-copy h3 span{color:var(--edge)}
+.career-copy>p{font-size:14px;line-height:1.75;min-height:74px;margin:0 0 22px;color:#bfccdb}
+.career-detail-title{display:flex;align-items:center;gap:14px;color:#a8e4b2;font-size:11px;letter-spacing:.16em;font-weight:800;padding:0 0 12px;border-bottom:1px solid rgba(192,222,239,.13)}
+.career-detail-title span{margin-left:auto;color:#80bc8b}
+.career-perks{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0 20px}
+.career-perks span{border:1px solid rgba(151,218,165,.23);background:rgba(91,152,107,.09);color:#b9eec4;border-radius:6px;padding:5px 10px;font-size:12px}
+.career-drawback{display:flex;flex-direction:column;gap:5px;border-left:2px solid #e67b88;padding-left:13px;background:linear-gradient(90deg,#b74f5a0a,transparent)}
+.career-drawback strong{color:#eb94a0;letter-spacing:.16em;font-size:10px}
+.career-drawback span{color:#b8c5d3;font-size:12px}
+.career-footnote{display:flex;justify-content:center;align-items:center;gap:12px;text-align:center;font-size:11px;letter-spacing:.17em;color:#9aaec4;margin-top:26px}
+.pulse-dot{width:7px;height:7px;border-radius:50%;background:#b9ddab;box-shadow:0 0 0 4px #a4e8a019;animation:beacon 2s ease-in-out infinite}
+@keyframes ring-breathe{to{transform:translateX(-50%) scale(1.08);opacity:.55}}
+@keyframes beacon{50%{box-shadow:0 0 0 9px #a4e8a007}}
+/* Revelação em rolagem: preserva IntersectionObserver e acessibilidade */
+.career-card.reveal{opacity:0;transform:translateY(52px) scale(.975)}
+.career-card.reveal.visible{opacity:1;transform:translateY(0) scale(1)}
+.career-card.engineer.reveal{transition-delay:.13s}
+.section-head.reveal.visible h2{animation:heading-come .8s both}
+@keyframes heading-come{from{opacity:.6;letter-spacing:.075em}to{opacity:1;letter-spacing:.012em}}
+@media(max-width:850px){.career-grid{grid-template-columns:1fr;max-width:630px;margin:auto}.career-copy>p{min-height:0}.career-stage{height:360px}.career-figure{height:365px}}
+@media(max-width:520px){.career-stage{height:320px}.career-figure{height:338px}.career-copy{padding:0 20px 25px}.career-topline{padding:18px 19px}.career-copy h3{font-size:38px}.career-footnote{font-size:10px;letter-spacing:.08em}}
+@media(prefers-reduced-motion:reduce){.career-rings,.pulse-dot{animation:none}.career-card,.career-figure{transition:none}.career-card.reveal{opacity:1;transform:none}.section-head.reveal.visible h2{animation:none}}
+</style>
+</head>
+<body>
+<header class="topbar"><nav aria-label="Navegação principal" class="nav shell"><div class="links" id="navLinks"><a href="#universo">O universo</a><a href="#faccoes">Facções</a><a href="#profissoes">Profissões</a><a href="#skills">Skills</a><a href="#sistemas">Sistemas</a><a href="desenvolvimento.html">Atualizações</a></div><button aria-expanded="false" aria-label="Abrir menu" class="menu-btn" id="menuBtn" type="button">☰</button><button aria-pressed="false" class="sound" id="soundToggle" type="button">Som: off</button></nav></header>
+<main>
+<section class="hero" id="inicio"><div aria-hidden="true" class="hero-bg"></div><canvas aria-hidden="true" class="weather-overlay" id="weatherOverlay"></canvas><div class="shell hero-content"><div class="hero-kicker">UM MUNDO DIVIDIDO. UM FUTURO EM DISPUTA.</div><img alt="FrontMine Cold War" class="hero-logo" src="assets/frontmine-logo.webp"/><h1>SOBREVIVA. EVOLUA. ESCOLHA SEU LADO.</h1><p class="hero-copy">Duas facções. Um mundo hostil. Tecnologia, indústria, combate e sobrevivência extrema em uma Guerra Fria onde cada decisão importa.</p><div class="cta-row"><a class="btn btn-gold" href="#faccoes">EXPLORE O UNIVERSO ↗</a><a class="btn btn-ghost" href="desenvolvimento.html">NOTAS DE ATUALIZAÇÃO ↓</a></div></div><div class="scroll-cue">DESÇA PARA EXPLORAR</div></section>
+<div aria-label="Números do projeto" class="shell stats reveal"><div class="stat"><strong>02</strong><span>Facções rivais</span></div><div class="stat"><strong>02</strong><span>Profissões</span></div><div class="stat"><strong>05</strong><span>Habilidades</span></div><div class="stat"><strong>120</strong><span>Níveis por skill*</span></div></div>
+<section class="section" id="universo"><div class="shell"><div class="section-head reveal"><div class="eyebrow">01 / O UNIVERSO</div><h2>O MUNDO NÃO VAI<br/>ESPERAR POR VOCÊ.</h2><p>Um cenário de tensão permanente. Recursos são poder. A tecnologia decide batalhas. E sobreviver ao ambiente pode ser tão difícil quanto enfrentar um inimigo.</p></div><div class="grid3"><div class="card feature reveal"><span class="feature-icon">☢</span><span class="num">01</span><h3>Guerra fria</h3><p>Capitalistas e Comunistas disputam influência em um mundo onde alianças, rivalidades e traições podem mudar tudo.</p></div><div class="card feature reveal"><span class="feature-icon">⚙</span><span class="num">02</span><h3>Era industrial</h3><p>Das primeiras máquinas à automação, das fábricas aos sistemas de energia e tecnologia nuclear.</p></div><div class="card feature reveal"><span class="feature-icon">❄</span><span class="num">03</span><h3>Sobrevivência real</h3><p>Frio, calor, sede, fome, stamina, tempestades e equipamentos que fazem diferença para continuar vivo.</p></div></div></div></section>
+<section class="section dark-section" id="faccoes"><div class="shell"><div class="section-head reveal"><div class="eyebrow">02 / CONFLITO GLOBAL</div><h2>DOIS LADOS.<br/>UM MESMO MUNDO.</h2><p>Sua facção define sua identidade, sua afinidade climática e com quem você compartilha informações. A escolha é permanente, salvo intervenção administrativa.</p></div><div class="grid2"><article class="card faction red reveal"><span class="icon-big">☭</span><span class="tag">O INVERNO É NOSSO ALIADO</span><h3>COMUNISTAS</h3><p>Forjados pelos invernos rigorosos de uma ilha congelada, aprenderam a enfrentar o frio e a aproveitar cada recurso. Sua força nasce da resistência e da produção coletiva.</p><ul><li>+20% de resistência ao frio</li><li>−15% de fome adicional pelo frio</li><li>−10% de stamina em clima frio</li><li>+15% de aquecimento em recuperação</li></ul></article><article class="card faction blue reveal"><span class="icon-big">◆</span><span class="tag">O CALOR NÃO NOS DETÉM</span><h3>CAPITALISTAS</h3><p>Isolados sob o sol escaldante de uma ilha tropical, transformaram a escassez em comércio e expansão industrial. Prosperam onde o calor põe os outros à prova.</p><ul><li>+20% de resistência ao calor</li><li>−15% de sede adicional pelo calor</li><li>−10% de stamina em clima quente</li><li>+15% de resfriamento em recuperação</li></ul></article></div><p class="reveal" style="font-size:12px;margin-top:18px">* Valores de referência da configuração do FrontMine Core. Kits iniciais térmicos e comunicação exclusiva por chat de facção.</p></div></section>
+<section class="section professions-section" id="profissoes"><div class="shell">
+<div class="section-head reveal profession-heading"><div class="eyebrow">03 / DEFINA SEU CAMINHO</div><h2>DOIS CAMINHOS.<br/><span class="accent-gold">UM ÚNICO DESTINO.</span></h2><p>Militar ou Engenheiro? Sua especialização molda a forma de sobreviver — mas nenhuma profissão impede que você evolua todas as Skills.</p></div>
+<div class="career-grid">
+<article class="career-card soldier reveal" data-tilt="">
+<div class="career-topline"><span class="career-index">PROTOCOLO 01 <i></i> DEFESA &amp; COMBATE</span><span class="career-cross">✳</span></div>
+<div class="career-stage"><div aria-hidden="true" class="career-rings"></div><div aria-hidden="true" class="career-glow"></div><img alt="Ilustração oficial do Sobrevivente Militar, equipado com armamento e colete tático" class="career-figure" loading="lazy" src="assets/classe-militar.webp"/></div>
+<div class="career-copy"><span class="career-kicker">ESPECIALIZAÇÃO / OPERAÇÕES DE CAMPO</span><h3>SOBREVIVENTE <span>MILITAR</span></h3><p>Na linha de frente, sobreviver é tão importante quanto vencer. Combate, resistência e disciplina para enfrentar o que vier.</p>
+<div class="career-detail-title">VANTAGENS <span>▲</span></div><div class="career-perks"><span>Especialização em combate</span><span>Resistência e armamentos</span><span>Menor fome em combate</span></div>
+<div class="career-drawback"><strong>CONTRAPARTIDA</strong><span>Menor ganho de XP em Mineração (balanceamento em validação).</span></div></div>
+</article>
+<article class="career-card engineer reveal" data-tilt="">
+<div class="career-topline"><span class="career-index">PROTOCOLO 02 <i></i> INDÚSTRIA &amp; TECNOLOGIA</span><span class="career-cross">⌘</span></div>
+<div class="career-stage"><div aria-hidden="true" class="career-rings"></div><div aria-hidden="true" class="career-glow"></div><img alt="Ilustração oficial do Sobrevivente Engenheiro, com capacete, óculos e chave inglesa" class="career-figure" loading="lazy" src="assets/classe-engenheiro.webp"/></div>
+<div class="career-copy"><span class="career-kicker">ESPECIALIZAÇÃO / DESENVOLVIMENTO INDUSTRIAL</span><h3>SOBREVIVENTE <span>ENGENHEIRO</span></h3><p>O futuro nasce nas oficinas. Domine recursos, máquinas e produção para transformar sucata em superioridade tecnológica.</p>
+<div class="career-detail-title">VANTAGENS <span>▲</span></div><div class="career-perks"><span>Especialização em mineração</span><span>Fabricação e tecnologia</span><span>Menor sede durante mineração</span></div>
+<div class="career-drawback"><strong>CONTRAPARTIDA</strong><span>Menor ganho de XP em Combate e Resistência (balanceamento em validação).</span></div></div>
+</article></div>
+<div class="career-footnote reveal"><span class="pulse-dot"></span> AMBAS AS PROFISSÕES PODEM EVOLUIR TODAS AS CINCO HABILIDADES.</div>
+</div></section>
+<section class="section dark-section" id="skills"><div class="shell"><div class="section-head reveal"><div class="eyebrow">04 / PROGRESSÃO</div><h2>O PODER SE CONQUISTA.</h2><p>Cinco habilidades, até 120 níveis por habilidade (limite configurável). Evolua com atividades legítimas e desbloqueie o uso e a fabricação de equipamentos conforme as regras do servidor.</p></div><div class="skills reveal"><div class="skill"><span class="symbol">⚔</span><strong>Combate</strong><small>Armas e confrontos</small><div class="progress-track"></div></div><div class="skill"><span class="symbol">⬡</span><strong>Resistência</strong><small>Armaduras e proteção</small><div class="progress-track"></div></div><div class="skill"><span class="symbol">⛏</span><strong>Mineração</strong><small>Ferramentas e recursos</small><div class="progress-track"></div></div><div class="skill"><span class="symbol">➤</span><strong>Agilidade</strong><small>Movimentação válida</small><div class="progress-track"></div></div><div class="skill"><span class="symbol">⚙</span><strong>Fabricação</strong><small>Criação de equipamentos</small><div class="progress-track"></div></div></div><p style="font-size:12px;margin-top:15px">* Barras ilustrativas, não representam dados reais de jogadores.</p></div></section>
+<section class="section" id="sistemas"><div class="shell"><div class="section-head reveal"><div class="eyebrow">05 / EXPERIÊNCIA</div><h2>UM SERVIDOR.<br/>MUITAS FORMAS DE SOBREVIVER.</h2></div><div class="grid3"><div class="card reveal"><span class="feature-icon">🔒</span><h3>Requirements</h3><p>Requisitos de habilidades para fabricar e utilizar equipamentos. Editor administrativo visual com mais de 12 mil itens registrados e importação/exportação JSON.</p></div><div class="card reveal"><span class="feature-icon">🌪</span><h3>Clima extremo</h3><p>Tempestades, nevascas e tornados raros. Sobrevivência térmica com o LSO e clima dinâmico do Weather2.</p></div><div class="card reveal"><span class="feature-icon">🏭</span><h3>Indústria</h3><p>Create, Mekanism, Immersive Engineering e outras tecnologias para criar fábricas, redes de energia e bunkers.</p></div><div class="card reveal"><span class="feature-icon">🎯</span><h3>Armamentos</h3><p>Armas e equipamentos modernos, com progressão real e requisitos que impedem pular etapas de treinamento.</p></div><div class="card reveal"><span class="feature-icon">🏙</span><h3>Exploração</h3><p>Prédios abandonados, estruturas congeladas, bases e ruínas em um mundo com perigos e oportunidades.</p></div><div class="card reveal"><span class="feature-icon">📖</span><h3>Manual de Skills</h3><p>Árvores de quests planejadas para ensinar as habilidades e acompanhar marcos de progressão. Desenvolvimento e QA em andamento.</p></div></div></div></section>
+<section class="section dark-section" id="lore"><div class="shell"><div class="section-head reveal"><div class="eyebrow">06 / HISTÓRIA</div><h2>ANTES DA GUERRA,<br/>HOUVE O SILÊNCIO.</h2></div><div class="lore reveal"><div aria-label="Ilhas tropicais, congeladas e vulcânicas do universo FrontMine" class="lore-visual" role="img"></div><div class="lore-body"><div class="eyebrow">ARQUIVO / FMW-001</div><h3>UM MUNDO FRATURADO</h3><p>O isolamento transformou duas sociedades. De um lado, o inverno ensinou resistência. Do outro, o calor alimentou a indústria e o comércio.</p><p>Enquanto ambos disputam recursos, instalações abandonadas revelam os vestígios de um mundo que existia antes da divisão. Sobreviver não é suficiente. É preciso construir, evoluir e decidir em quem confiar.</p><p class="quote">“O mundo não pertence a quem chegou primeiro. Pertence a quem consegue permanecer.”</p><p style="font-size:12px">Lore promocional. Territórios especiais e eventos narrativos fazem parte do planejamento do servidor.</p></div></div></div></section>
+<section class="section dark-section" id="atualizacoes"><div class="shell"><div class="section-head"><div class="eyebrow">07 / CENTRAL DE DESENVOLVIMENTO</div><h2>A GUERRA ESTÁ<br/>GANHANDO FORMA.</h2><p>Acompanhe a construção do FrontMine, as entregas do Core e Military e o caminho até a beta integrada.</p></div><div class="grid3"><article class="card"><span class="tag">Em desenvolvimento</span><h3>Progresso real</h3><p>Indicadores de implementação e homologação, sem confundir código pronto com lançamento.</p><a class="btn btn-ghost" href="desenvolvimento.html#progresso">Ver progresso</a></article><article class="card"><span class="tag">Diário de bordo</span><h3>Atualizações</h3><p>Novidades, correções, testes e próximos passos de cada entrega.</p><a class="btn btn-ghost" href="desenvolvimento.html#devlog">Ver atualizações</a></article><article class="card"><span class="tag">Comunidade</span><h3>Roadmap e testes</h3><p>Conheça os sistemas previstos, o backlog e como participar quando a beta estiver disponível.</p><a class="btn btn-ghost" href="desenvolvimento.html#testes">Como testar</a></article></div></div></section>
+<section class="section dark-section" id="perguntas"><div class="shell"><div class="section-head reveal"><div class="eyebrow">08 / INTEL</div><h2>INFORMAÇÕES DE CAMPO.</h2></div><div class="faq-list reveal"><details><summary>Posso evoluir todas as Skills com qualquer profissão?</summary><p>Sim. Militar e Engenheiro oferecem bônus e penalidades específicos, mas ambas as profissões podem desenvolver Combate, Resistência, Mineração, Agilidade e Fabricação.</p></details><details><summary>Posso trocar de facção?</summary><p>A escolha normal é permanente. Um administrador pode resetar a seleção para permitir que o próprio jogador escolha novamente.</p></details><details><summary>Como falar apenas com a minha facção?</summary><p>Use <code>/ffc sua mensagem</code> para enviar diretamente ao chat da facção ou <code>/f chat</code> para alternar o canal.</p></details><details><summary>O clima pode destruir minha base?</summary><p>O perfil Weather2 relatado para o FrontMine limita a destruição a alguns tipos de folhas. Testes adicionais em jogo são necessários para homologar toda a proteção.</p></details><details><summary>Onde encontro o IP e o download do modpack?</summary><p>O endereço oficial e o link de distribuição ainda não foram informados para este site. Eles podem ser acrescentados quando o servidor estiver pronto para divulgação.</p></details></div></div></section>
+<section class="endcap"><div class="shell reveal"><img alt="FrontMine Cold War" src="assets/frontmine-logo.webp"/><h2>SEU LADO É UMA ESCOLHA.<br/>SOBREVIVER É UMA CONQUISTA.</h2><p>FrontMine: Cold War • Projeto em desenvolvimento</p><div class="cta-row"><a class="btn btn-gold" href="#inicio">VOLTAR AO INÍCIO ↑</a><a class="btn btn-ghost" href="desenvolvimento.html">VER CHANGELOG</a></div></div></section>
+</main>
+<footer class="footer"><div class="shell"><span>© 2026 FrontMine: Cold War • Projeto independente para Minecraft</span><span>Em desenvolvimento • Acompanhe o diário de bordo</span></div></footer>
+<div class="floating"><button aria-label="Voltar ao topo" class="to-top" id="toTop" title="Voltar ao topo" type="button">↑</button></div><div class="toast" id="toast" role="status"></div>
+<script>
+(function(){'use strict';const m=document.getElementById('menuBtn'),n=document.getElementById('navLinks');m.addEventListener('click',()=>{const is=n.classList.toggle('open');m.setAttribute('aria-expanded',String(is))});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');m.setAttribute('aria-expanded','false')}));document.getElementById('toTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));const obs=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');obs.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(x=>obs.observe(x));document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{let filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelectorAll('.note').forEach(x=>{x.style.display=filter==='all'||x.dataset.group===filter?'':'none'})}));
+// Profissões: parallax sutil do personagem na rolagem e profundidade sob mouse.
+const careerCards=[...document.querySelectorAll('.career-card')];
+const motionOk=!window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(motionOk){
+ let motionFrame=0;
+ const updateCareerMotion=()=>{
+  motionFrame=0;
+  const wh=window.innerHeight;
+  for(const card of careerCards){
+   const r=card.getBoundingClientRect();
+   if(r.bottom<0||r.top>wh)continue;
+   const figure=card.querySelector('.career-figure');
+   if(!figure)continue;
+   const progress=(wh*.5-(r.top+r.height*.5))/Math.max(wh,1);
+   figure.style.setProperty('--career-scroll',String(progress));
+   figure.style.translate=`0 ${Math.max(-17,Math.min(17,progress*30)).toFixed(1)}px`;
+  }
+ };
+ const queueCareer=()=>{if(!motionFrame)motionFrame=requestAnimationFrame(updateCareerMotion)};
+ window.addEventListener('scroll',queueCareer,{passive:true});
+ window.addEventListener('resize',queueCareer,{passive:true});queueCareer();
+ if(window.matchMedia('(hover: hover) and (pointer: fine)').matches){
+  for(const card of careerCards){
+   card.addEventListener('pointermove',e=>{
+    const r=card.getBoundingClientRect();
+    const x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    card.style.transform=`perspective(1400px) rotateY(${(x*3).toFixed(2)}deg) rotateX(${(-y*2).toFixed(2)}deg)`;
+   });
+   card.addEventListener('pointerleave',()=>{card.style.transform=''});
+  }
+ }
+}
+// Camada ambiental: neve à esquerda e brasas/fagulhas à direita.
+const canvas=document.getElementById('weatherOverlay');
+const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+if(canvas && !reduced.matches){
+ const g=canvas.getContext('2d',{alpha:true});
+ if(g){
+  let w=0,h=0,dpr=1,particles=[],last=0,frameId=0;
+  function reset(){
+   const r=canvas.getBoundingClientRect();w=r.width;h=r.height;
+   dpr=Math.min(window.devicePixelRatio||1,1.5);
+   canvas.width=Math.max(1,Math.round(w*dpr));canvas.height=Math.max(1,Math.round(h*dpr));
+   g.setTransform(dpr,0,0,dpr,0,0);
+   const count=Math.min(115,Math.max(42,Math.round(w/18)));
+   particles=Array.from({length:count},(_,i)=>{
+    const cold=i<Math.round(count*.55);
+    return {cold,x:cold?Math.random()*w*.53:w*(.54+Math.random()*.46),
+      y:Math.random()*h,r:cold?1.2+Math.random()*2.6:1+Math.random()*2.5,
+      sp:cold?17+Math.random()*38:14+Math.random()*30,
+      drift:(Math.random()-.5)*14,phase:Math.random()*6.3,
+      opacity:cold?.25+Math.random()*.54:.24+Math.random()*.5};
+   });
+  }
+  function draw(t){
+   frameId=requestAnimationFrame(draw);
+   if(document.hidden||t-last<32)return;
+   const dt=Math.min(.07,(t-last)/1000||.033);last=t;g.clearRect(0,0,w,h);
+   for(const p of particles){
+    p.phase+=dt*1.1;
+    p.y+=(p.cold?1:-1)*p.sp*dt;
+    p.x+=(p.drift+Math.sin(p.phase)*7)*dt;
+    if(p.cold){if(p.y>h+8){p.y=-8;p.x=Math.random()*w*.53;}}
+    else if(p.y< -8){p.y=h+8;p.x=w*(.54+Math.random()*.46)}
+    if(p.x<0)p.x=0;if(p.x>w)p.x=w;
+    if(p.cold){
+     g.fillStyle='rgba(224,244,255,'+p.opacity+')';
+     g.beginPath();g.arc(p.x,p.y,p.r,0,Math.PI*2);g.fill();
+     if(p.r>2.5){g.strokeStyle='rgba(213,238,255,'+(p.opacity*.55)+')';g.lineWidth=.7;g.beginPath();g.moveTo(p.x-p.r*1.7,p.y);g.lineTo(p.x+p.r*1.7,p.y);g.moveTo(p.x,p.y-p.r*1.7);g.lineTo(p.x,p.y+p.r*1.7);g.stroke();}
+    }else{
+     const alpha=p.opacity*(.7+.3*Math.sin(p.phase*2));
+     g.shadowBlur=9;g.shadowColor='rgba(255,114,29,.65)';
+     g.fillStyle='rgba(255,'+(120+Math.round(Math.random()*65))+',49,'+alpha+')';
+     g.beginPath();g.arc(p.x,p.y,p.r,0,Math.PI*2);g.fill();g.shadowBlur=0;
+    }
+   }
+  }
+  reset();window.addEventListener('resize',reset,{passive:true});frameId=requestAnimationFrame(draw);
+  reduced.addEventListener?.('change',e=>{if(e.matches){cancelAnimationFrame(frameId);g.clearRect(0,0,w,h)}});
+ }
+}
+// Trilha ambiente ORIGINAL: padrão ligado, sem botão. Navegadores podem bloquear
+// reprodução automática com som; retomamos na primeira interação do visitante.
+let audioCtx=null,master=null,osc=[],toneInterval=null,audioStarted=false;
+const notes=[55,61.735,65.406,49];
+function startAmbience(){
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;
+  if(!AC)return;
+  if(!audioCtx){
+   audioCtx=new AC();master=audioCtx.createGain();master.gain.value=.0;master.connect(audioCtx.destination);
+   master.gain.setTargetAtTime(.045,audioCtx.currentTime,1.2);
+   [55,82.4,110,164.8].forEach((hz,i)=>{
+    const o=audioCtx.createOscillator(),filter=audioCtx.createBiquadFilter(),gain=audioCtx.createGain();
+    o.type=i===2?'triangle':'sine';o.frequency.value=hz;
+    filter.type='lowpass';filter.frequency.value=320;
+    gain.gain.value=[.36,.19,.10,.04][i];
+    o.connect(filter).connect(gain).connect(master);o.start();osc.push(o);
+   });
+   let step=0;toneInterval=setInterval(()=>{
+    if(!audioCtx||audioCtx.state!=='running')return;
+    const base=notes[Math.floor(step/4)%notes.length],t=audioCtx.currentTime;
+    osc.forEach((o,i)=>o.frequency.setTargetAtTime(base*[1,1.5,2,3][i],t,1.4));step++;
+   },3900);
+  }
+  const promise=audioCtx.resume();
+  if(promise&&promise.then)promise.then(()=>{audioStarted=audioCtx?.state==='running'}).catch(()=>{});
+ }catch(e){}
+}
+const soundButton=document.getElementById('soundToggle');
+soundButton?.addEventListener('click',()=>{if(soundButton.getAttribute('aria-pressed')==='true'){soundButton.setAttribute('aria-pressed','false');soundButton.textContent='Som: off';audioCtx?.suspend();}else{soundButton.setAttribute('aria-pressed','true');soundButton.textContent='Som: on';startAmbience();}});
+document.addEventListener('visibilitychange',()=>{
+ if(!audioCtx)return;
+ if(document.hidden)audioCtx.suspend().catch(()=>{});
+ else if(audioStarted&&soundButton?.getAttribute('aria-pressed')==='true')audioCtx.resume().catch(()=>{});
+});
+})();
+</script>
+</body></html>
