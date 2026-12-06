@@ -36,3 +36,9 @@
 @media(max-width:760px){.fm-forces{grid-template-columns:1fr;max-width:550px;margin:auto}.fm-stage{height:330px}.fm-contract{grid-template-columns:1fr}.fm-duo{min-height:0;padding-top:18px}.fm-duo img{height:310px}.fm-contract-copy{padding:24px}.fm-ranks{gap:7px}.fm-rank{padding:13px 10px}.fm-stars{grid-template-columns:repeat(2,minmax(0,1fr))}.fm-wanted{padding:20px}.links{gap:0}}
 @media(max-width:380px){.fm-duo img{height:250px}.fm-ranks{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.fm-stage img{transition:none}}
+
+/* Quatro forças: composição simétrica, com adaptação para telas menores. */
+.fm-unit.hostile{--unit:#ffab76;--rgb:224,91,48;background:linear-gradient(160deg,#37201e,#0e1725 66%)}
+.fm-forces{grid-template-columns:repeat(4,minmax(0,1fr))}.fm-forces .fm-copy{padding:20px 18px 25px}.fm-forces .fm-copy h3{font-size:clamp(25px,2.5vw,33px)}
+@media(max-width:1050px){.fm-forces{grid-template-columns:repeat(2,minmax(0,1fr))}.fm-forces .fm-copy h3{font-size:32px}}
+@media(max-width:600px){.fm-forces{grid-template-columns:1fr}.fm-forces .fm-copy h3{font-size:33px}}
