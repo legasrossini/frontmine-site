@@ -106,7 +106,32 @@ header.topbar .sound {display:grid;place-items:center;width:40px;height:40px;pad
   .showcase:nth-child(3) {transition-delay:140ms}
   @media (hover:hover) and (pointer:fine) {
     .faction:hover .faction-art img {transform:translateY(-3px) scale(1.15)}
-    .faction.red:hover {border-color:#9acdf6;box-shadow:0 18px 54px #83cfff24}
-    .faction.blue:hover {border-color:#efb078;box-shadow:0 18px 54px #ff943024}
   }
 }
+
+.faction.red {--edge:#ff6576; --tint:255,83,101}
+.faction.blue {--edge:#69b3ff; --tint:80,164,255}
+.card.faction {
+  isolation:isolate; border:1px solid rgba(var(--tint),.35); border-radius:19px;
+  box-shadow:0 22px 75px #0005;
+}
+.faction::after {
+  content:""; position:absolute; inset:0 0 auto; height:3px; z-index:5;
+  background:linear-gradient(90deg,transparent,var(--edge),transparent); pointer-events:none;
+}
+@media(hover:hover) and (pointer:fine){
+  .card.faction:hover {border-color:rgba(var(--tint),.8);box-shadow:0 24px 85px rgba(var(--tint),.17),0 22px 80px #0008}
+}
+#wanted-stamp {
+  position:fixed;left:50%;top:38%;z-index:45;pointer-events:none;visibility:hidden;
+  transform:translate(-50%,-50%) rotate(-6deg);color:#ff5864;background:#210a0ee6;
+  border:4px double currentColor;padding:.04em .2em .08em;
+  font:800 clamp(44px,8vw,108px)/1 'Barlow Condensed',Impact,sans-serif;letter-spacing:.05em;
+}
+#wanted-stamp.active {animation:wanted-arrival 1.5s ease-out}
+@keyframes wanted-arrival {
+  0% {visibility:visible;opacity:0;scale:1.07}
+  16%,63% {visibility:visible;opacity:1;scale:1}
+  100% {visibility:hidden;opacity:0;scale:1}
+}
+@media(prefers-reduced-motion:reduce){#wanted-stamp.active{animation:none}}
