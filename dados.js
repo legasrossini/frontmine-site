@@ -1,12 +1,11 @@
-// Fonte única dos dados públicos. Atualize este objeto a cada relatório.
 window.FRONTMINE = {
   "updated": "08/12/2026",
   "phase": "Pré-release pública · 0.6.1",
   "military": {
     "total": 94,
-    "implemented": 35,
-    "partial": 59,
-    "validated": 24,
+    "implemented": 40,
+    "partial": 54,
+    "validated": 29,
     "version": "0.1.0-alpha.22-dev",
     "installed": "0.1.0-alpha.21"
   },
@@ -17,71 +16,59 @@ window.FRONTMINE = {
   "modules": [
     [
       "Core",
-      "Avançado",
-      "Facções, profissões, cinco habilidades, requisitos de uso e fabricação.",
-      "Homologação final, balanceamento e validação de crafts alternativos."
+      "Publicado",
+      "Sua facção e as regras compartilhadas da plataforma.",
+      ""
+    ],
+    [
+      "MMO",
+      "Publicado",
+      "Profissões, habilidades e progressão de equipamento.",
+      ""
+    ],
+    [
+      "NPCs",
+      "Publicado",
+      "Personagens e perfis que dão vida ao arquipélago.",
+      ""
+    ],
+    [
+      "World",
+      "Publicado",
+      "Territórios, fronteiras, proteção e atividade vulcânica.",
+      ""
     ],
     [
       "Military",
-      "Em desenvolvimento",
-      "Mercenários, guardas, soldados, Hostiles, Wanted, Central de Procurados, regeneração e combate.",
-      "IA coletiva, perfis, contornos, equipamentos, artilheiros e testes integrados."
+      "Publicado",
+      "Esquadrões, comportamento dos combatentes, veículos e sistema Wanted.",
+      ""
     ],
     [
-      "Modpack e sobrevivência",
-      "Em integração",
-      "Forge 1.20.1, tecnologia industrial, clima, temperatura, fome, sede e segurança.",
-      "Compatibilidade, configurações finais e desempenho sustentado."
-    ],
-    [
-      "Mundo e territórios",
-      "Planejado",
-      "Ilhas capitalista e comunista, zonas neutras, comércio e exploração.",
-      "Mapa oficial, regiões, spawns e regras de proteção."
-    ],
-    [
-      "Economia e progressão",
-      "Em integração",
-      "FM Coins, Lightman’s Currency, habilidades e requisitos.",
-      "Preços, lojas, balanceamento industrial e missões FTB Quests."
-    ],
-    [
-      "Servidor e lançamento",
-      "Planejado",
-      "Experiência multiplayer de sobrevivência e guerra fria.",
-      "Beta integrada, segurança, carga, distribuição e abertura."
+      "Economy",
+      "Publicado",
+      "Banco, moeda, recrutamento e comércio com os NPCs.",
+      ""
     ]
   ],
   "roadmap": [
     [
       "01",
-      "Concluir Military",
-      "Em desenvolvimento",
-      "IA tática, cobertura, supressão, coordenação, painel, perfis e veículos."
+      "Distribuição coordenada",
+      "Publicado",
+      "Os seis módulos integram a pré-release 0.6.1."
     ],
     [
       "02",
-      "Finalizar Core",
-      "A seguir",
-      "Requisitos, profissões, progressão e QA final."
+      "Testes pelos jogadores",
+      "Em andamento",
+      "Livros, descrições, busca bilíngue e escolha de facção."
     ],
     [
       "03",
-      "Integrar modpack e mapa",
-      "A seguir",
-      "Clima, territórios, economia, quests e proteção."
-    ],
-    [
-      "04",
-      "Beta integrada",
+      "Servidor oficial",
       "Planejado",
-      "Homologação de gameplay, multiplayer, desempenho e estabilidade."
-    ],
-    [
-      "05",
-      "Lançamento",
-      "Planejado",
-      "Distribuição oficial e abertura do servidor; sem data anunciada."
+      "A abertura ainda não tem data anunciada."
     ]
   ],
   "backlog": [
@@ -115,8 +102,31 @@ window.FRONTMINE = {
     ]
   ],
   "updates": [
-    {"version": "0.6.1", "date": "08/12/2026", "group": "platform", "title": "O arquipélago fala português", "summary": "Pré-release pública para Minecraft Java 1.20.1.", "items": ["O cliente inclui busca bilíngue no JEI e traduções de livros, itens e descrições. O CurseForge importa o Brazilian Localization Project e o complemento do FrontMine.", "A escolha de facção recebeu novas artes com neve e brasas. Novos perfis começam em português do Brasil e com escala de interface 2×.", "M abre o mapa, F6 controla o microfone e F7 abre o mapa tático. A configuração de fair-play restringe o radar e a exibição de cavernas."], "pending": "Validação pelos jogadores dos livros, das descrições e da busca no cliente importado."},
-    {"version":"0.1.0-beta.1","date":"Primeira beta pública","group":"military","title":"O rádio do Recrutador","summary":"A primeira distribuição pública levou o menu Cold War e o Rádio Militar aos jogadores.","items":["Compre o rádio no Recrutador para consultar seus mercenários e enviar ordens ao esquadrão.","Em veículos compatíveis, a tripulação pode recarregar com munição da mochila."]},
+    {
+      "version": "0.6.1",
+      "date": "08/12/2026",
+      "group": "platform",
+      "title": "O arquipélago fala português",
+      "summary": "Pré-release pública para Minecraft Java 1.20.1.",
+      "items": [
+        "O cliente inclui busca bilíngue no JEI e traduções de livros, itens e descrições. O CurseForge importa o Brazilian Localization Project e o complemento do FrontMine.",
+        "A escolha de facção recebeu novas artes com neve e brasas. Novos perfis começam em português do Brasil e com escala de interface 2×.",
+        "M abre o mapa, F6 controla o microfone e F7 abre o mapa tático. A configuração de fair-play restringe o radar e a exibição de cavernas.",
+        "Core, MMO, NPCs, World, Military e Economy agora são distribuídos juntos na versão 0.6.1. Os comandos foram reorganizados por módulo."
+      ],
+      "pending": "Validação pelos jogadores dos livros, das descrições e da busca no cliente importado."
+    },
+    {
+      "version": "0.1.0-beta.1",
+      "date": "Primeira beta pública",
+      "group": "military",
+      "title": "O rádio do Recrutador",
+      "summary": "A primeira distribuição pública levou o menu Cold War e o Rádio Militar aos jogadores.",
+      "items": [
+        "Compre o rádio no Recrutador para consultar seus mercenários e enviar ordens ao esquadrão.",
+        "Em veículos compatíveis, a tripulação pode recarregar com munição da mochila."
+      ]
+    },
     {
       "version": "Military · alpha.22-dev",
       "date": "06/12/2026 · 19h09",

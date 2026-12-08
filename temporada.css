@@ -60,3 +60,29 @@
   #inicio .hero-content {padding:0 0 82px;margin-top:-12px}
   #inicio .weather-overlay {top:58px;height:56.28vw}
 }
+.showcases {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.showcase {--glow:#22493e;overflow:hidden;border:1px solid #ffffff21;border-radius:16px;background:radial-gradient(ellipse at 50% 22%,var(--glow),#101a29 68%);display:flex;flex-direction:column}
+.showcase.frota {--glow:#284763}.showcase.arsenal {--glow:#593b29}
+.showcase img {display:block;width:100%;aspect-ratio:1.2;object-fit:contain;padding:18px 12px 0;filter:drop-shadow(0 12px 10px #0006)}
+.showcase div {padding:24px}.showcase p {color:#c1cbd9;margin:0}
+.hero-scene {animation:scene-breathe 8s ease-in-out infinite alternate}
+@keyframes scene-breathe {from{transform:scale(1)}to{transform:scale(1.05)}}
+.sky-bolts .bolt {opacity:0;animation:sky-current 5.6s linear infinite;stroke-width:2.4}
+.sky-bolts .west {animation-delay:-4.1s}.sky-bolts .east {animation-delay:-2.7s}.sky-bolts .centre {animation-delay:-1s}
+@keyframes sky-current {0%,10%,100%{opacity:0}3%{opacity:.9}6%{opacity:.27}}
+.eye-flame {animation:eye-flicker .84s ease-in-out infinite alternate;transform-origin:0 0}
+.second-eye {animation-delay:-.37s}
+@keyframes eye-flicker {from{transform:scale(.85,.7) skewX(-6deg);opacity:.75}to{transform:scale(1.05,1.18) skewX(8deg);opacity:1}}
+.portal-pulse {animation:portal-glow 2.4s ease-in-out infinite alternate}
+header.topbar {height:58px;background:rgba(5,10,20,.85)}
+header.topbar .nav {justify-content:center;gap:20px;height:100%}
+header.topbar .links {gap:clamp(12px,2.2vw,36px)}
+header.topbar .sound {display:flex;font-size:13px}
+@media(max-width:760px){.showcases{grid-template-columns:1fr}.showcase img{aspect-ratio:1.7}header.topbar .nav{justify-content:flex-end}header.topbar .links{gap:0}}
+@media(prefers-reduced-motion:reduce){#inicio .hero-scene,#inicio .hero-scene *{animation:none}.sky-bolts .bolt{opacity:0}}
+.economy-field {display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center;padding-block:clamp(48px,7vw,100px)}
+.economy-field img {display:block;width:100%;height:auto;filter:drop-shadow(0 15px 20px #0006)}
+.economy-field h2 {font-size:clamp(34px,4vw,58px)}
+.economy-field dt {font-weight:750;color:var(--gold);margin-top:12px}
+.economy-field dd {margin:0;color:#c1cbd9}
+@media(max-width:760px){.economy-field{grid-template-columns:1fr}}
