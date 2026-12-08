@@ -241,7 +241,7 @@ window.FRONTMINE = {
   ],
   "access": {
     "public": true,
-    "download": "https://github.com/legasrossini/frontmine-client/tree/main#readme",
+    "download": "https://github.com/legasrossini/frontmine-client/releases/download/v0.6.1/FrontMine-Client.zip",
     "server": "",
     "community": "",
     "message": "O cliente 0.6.1 está disponível para testes. O servidor oficial ainda aguarda abertura."
