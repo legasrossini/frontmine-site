@@ -1,6 +1,6 @@
 .play-nav {padding:8px 18px}
 .faction .faction-art {margin:-35px -35px 24px;overflow:hidden;position:relative;aspect-ratio:16/9}
-.faction-art img {width:100%;height:100%;object-fit:cover;display:block}
+.faction-art img {width:100%;height:100%;object-fit:cover;object-position:center top;transform-origin:center top;display:block}
 .faction-art::after {content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#0b1320)}
 .faction .tag {align-self:flex-start}
 .motes {position:absolute;inset:0;pointer-events:none;overflow:hidden}
@@ -14,7 +14,9 @@
 .guide .nav {justify-content:space-between}
 .guide .nav img {width:110px;display:block}
 .guide main {padding:110px 0 72px}
-.guide-heading {padding:clamp(24px,5vw,68px);border-radius:16px;background:linear-gradient(90deg,#091320f7 5%,#091320d9 50%,#09132047),url(assets/arquipelago-tempestade-061.png) center/cover}
+.guide-heading {display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.22fr);align-items:center;gap:clamp(16px,3vw,40px);padding:clamp(18px,3vw,42px);border-radius:16px;background:radial-gradient(ellipse at 75% 70%,#422e20,transparent 58%),#101a28}
+.guide-instructor {display:block;width:100%;height:auto}
+@media(max-width:760px){.guide-heading{grid-template-columns:1fr}.guide-instructor{grid-row:1}}
 .guide-heading h1 {font-size:clamp(44px,7vw,82px);margin:12px 0}
 .guide-heading p {color:#e7eaf0}
 .guide ol {max-width:780px;margin:32px auto 0;padding-left:32px}
@@ -101,11 +103,11 @@ header.topbar .sound {display:grid;place-items:center;width:40px;height:40px;pad
 @media(max-width:760px){.fm-wanted#procurados{grid-template-columns:1fr}}
 
 @media (prefers-reduced-motion:no-preference) {
-  .faction-art img {transform:scale(1.09);transition:transform .8s cubic-bezier(.2,.75,.25,1)}
+  .faction-art img {transform:scale(1.025);transition:transform .8s cubic-bezier(.2,.75,.25,1)}
   .showcase:nth-child(2) {transition-delay:70ms}
   .showcase:nth-child(3) {transition-delay:140ms}
   @media (hover:hover) and (pointer:fine) {
-    .faction:hover .faction-art img {transform:translateY(-3px) scale(1.15)}
+    .faction:hover .faction-art img {transform:scale(1.07)}
   }
 }
 
