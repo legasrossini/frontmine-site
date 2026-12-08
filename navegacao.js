@@ -12,7 +12,7 @@ sound.addEventListener('click', async () => {
 });
 function showSound() {
  sound.setAttribute('aria-pressed', String(!music.paused));
- sound.textContent = music.paused ? 'Som: off' : 'Som: on';
+ sound.title = music.paused ? 'Ativar música' : 'Silenciar música';
 }
 music.addEventListener('playing', showSound);
 music.addEventListener('pause', showSound);
