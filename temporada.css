@@ -99,3 +99,14 @@ header.topbar .sound {display:grid;place-items:center;width:40px;height:40px;pad
 .wanted-copy {padding:clamp(20px,3vw,44px)}
 .wanted-copy p {margin:0;color:#d7dfe9}
 @media(max-width:760px){.fm-wanted#procurados{grid-template-columns:1fr}}
+
+@media (prefers-reduced-motion:no-preference) {
+  .faction-art img {transform:scale(1.09);transition:transform .8s cubic-bezier(.2,.75,.25,1)}
+  .showcase:nth-child(2) {transition-delay:70ms}
+  .showcase:nth-child(3) {transition-delay:140ms}
+  @media (hover:hover) and (pointer:fine) {
+    .faction:hover .faction-art img {transform:translateY(-3px) scale(1.15)}
+    .faction.red:hover {border-color:#9acdf6;box-shadow:0 18px 54px #83cfff24}
+    .faction.blue:hover {border-color:#efb078;box-shadow:0 18px 54px #ff943024}
+  }
+}
