@@ -9,7 +9,7 @@ $('militaryPercent').textContent=pct(percent(m.implemented));$('militaryCount').
 for(const [name,count,cls] of [['Implementados',m.implemented,'complete'],['Parciais',m.partial,'partial'],['Ausentes',absent,'absent']]){const b=el('span',cls);b.style.width=percent(count)+'%';$('militaryBar').append(b);const l=el('span');append(l,el('i',cls),document.createTextNode(`${count} ${name.toLowerCase()}`));$('legend').append(l)}
 $('militaryBar').setAttribute('aria-label',`${m.implemented} implementados, ${m.partial} parciais, ${absent} ausentes`);
 $('qaCount').textContent=`${m.validated} de ${m.total} requisitos · ${pct(percent(m.validated))}`;const q=el('span','complete');q.style.width=percent(m.validated)+'%';$('qaBar').append(q);$('qaBar').setAttribute('aria-label',$('qaCount').textContent);
-$('versions').textContent=`Core: ${d.core.version} (desenvolvimento) · Military: ${m.version} (checkpoint interno). Instância de QA: Core ${d.core.installed}, Military ${m.installed}.`;
+$('versions').textContent=`Histórico de 06/12/2026 · Core: ${d.core.version} · Military: ${m.version} (checkpoint interno). Instância de QA: Core ${d.core.installed}, Military ${m.installed}.`;
 for(const [name,state,desc,next] of d.modules){$('modules').append(append(el('article','card module'),status(state),el('h3','',name),el('p','',desc),el('p','small','Próximo: '+next)))}
 for(const [step,title,state,desc] of d.roadmap){const a=append(el('article'),status(state),el('h3','',title),el('p','',desc));a.dataset.step=step;$('road').append(a)}
 for(const [title,desc] of d.backlog){$('future').append(append(el('article'),el('h3','',title),el('p','',desc)))}

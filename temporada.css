@@ -1,0 +1,25 @@
+﻿.play-nav {padding:8px 18px}
+.faction .faction-art {margin:-35px -35px 24px;overflow:hidden;position:relative;aspect-ratio:16/9}
+.faction-art img {width:100%;height:100%;object-fit:cover;display:block}
+.faction-art::after {content:"";position:absolute;inset:50% 0 0;background:linear-gradient(transparent,#0b1320)}
+.faction .tag {align-self:flex-start}
+.motes {position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.motes i {position:absolute;top:0;width:4px;height:4px;border-radius:50%;background:#eefaff;box-shadow:0 0 5px #aedfff;animation:snowfall 5s linear infinite}
+.capitalista .motes i {top:auto;bottom:0;background:#ffce6d;box-shadow:0 0 6px #ff703d;animation-name:embers}
+@keyframes snowfall {from{top:-3%;transform:translateX(-6px);opacity:.2}40%{opacity:.95}to{top:100%;transform:translateX(17px);opacity:.25}}
+@keyframes embers {from{bottom:-2%;transform:translateX(0);opacity:.9}to{bottom:95%;transform:translateX(-19px) scale(.45);opacity:0}}
+@media(prefers-reduced-motion:reduce){.motes{display:none}}
+@media(max-width:950px){.nav .links{gap:12px}}
+@media(max-width:760px){.nav .play-nav{margin-right:auto}.nav .sound{font-size:12px}}
+.guide .nav {justify-content:space-between}
+.guide .nav img {width:110px;display:block}
+.guide main {padding:110px 0 72px}
+.guide-heading {padding:clamp(24px,5vw,68px);border-radius:16px;background:linear-gradient(90deg,#091320f7 5%,#091320d9 50%,#09132047),url(assets/cold-war-world.webp) center/cover}
+.guide-heading h1 {font-size:clamp(44px,7vw,82px);margin:12px 0}
+.guide-heading p {color:#e7eaf0}
+.guide ol {max-width:780px;margin:32px auto 0;padding-left:32px}
+.guide li {padding:18px 0 18px 12px;border-bottom:1px solid var(--line)}
+.guide li::marker {color:var(--gold);font-weight:bold}
+.guide li h2 {font-size:26px;margin:0 0 8px}
+.guide li p {margin:0;color:#bdc9d8}
+.guide code {color:#ffe3ab;overflow-wrap:anywhere}
