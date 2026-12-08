@@ -86,18 +86,13 @@ header.topbar .sound {display:flex;font-size:13px}
 .economy-field dt {font-weight:750;color:var(--gold);margin-top:12px}
 .economy-field dd {margin:0;color:#c1cbd9}
 @media(max-width:760px){.economy-field{grid-template-columns:1fr}}
-.economy-art {
-  isolation:isolate; position:relative; overflow:hidden;
-  padding:clamp(12px,2vw,28px) 8px 0;
-  border:1px solid #c7975f55; border-radius:16px;
-  background:radial-gradient(ellipse at 24% 77%,#79603c 0,transparent 53%),
-             radial-gradient(ellipse at 82% 36%,#47354e,transparent 58%),#142031;
-}
+.economy-art {position:relative; isolation:isolate}
 .economy-art::before {
-  content:""; position:absolute; inset:0; z-index:-1; opacity:.22;
-  background:repeating-linear-gradient(135deg,transparent 0 21px,#f3ce8533 22px,transparent 23px 30px);
+  content:""; position:absolute; inset:-5% 0; z-index:-1; pointer-events:none;
+  background:radial-gradient(ellipse closest-side at 39% 52%,#f4a34155,transparent),
+             radial-gradient(ellipse closest-side at 73% 48%,#b280dc38,transparent);
+  filter:blur(14px);
 }
-.economy-art img {filter:drop-shadow(0 8px 12px #060a12aa)}
 .fm-wanted#procurados {padding:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);align-items:center;scroll-margin-top:76px}
 #procurados img {width:100%;height:auto;display:block}
 .wanted-copy {padding:clamp(20px,3vw,44px)}
